@@ -3,7 +3,7 @@
 A personal CV website built with HTML and CSS, submitted as part of an Internet Programming course assignment.
 
 ## Live Demo
-🔗 [rajibulalam5.github.io/IP-rp1-CV](https://rajibulalam5.github.io/css-report/)
+🔗 [rajibulalam5.github.io/CV](https://rajibulalam5.github.io/css-report/)
 
 ## Built With
 - HTML5
