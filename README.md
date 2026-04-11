@@ -8,7 +8,7 @@ A personal CV website built from scratch with HTML5 and CSS3, submitted as part 
 ## Built With
 - HTML5
 - CSS3
-- Google Fonts (Inter)
+
 
 ## CSS Implementation
 
